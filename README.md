@@ -67,8 +67,5 @@ python ingestion.py
 python main.py
 ```
 
-## Note
-
-Do not upload your `.env` file or API keys to GitHub.
 
 
